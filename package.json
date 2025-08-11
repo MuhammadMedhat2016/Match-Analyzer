@@ -1,0 +1,22 @@
+{
+  "name": "football-analytics-package",
+  "version": "1.0.0",
+  "description": "football-analytics-project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start-compile-dev": "tsc -w",
+    "start-run-dev": "nodemon ./dist/index.js",
+    "start-dev": "concurrently npm:start-*-dev",
+    "start-prod": "tsc && node ./dist/index.js"
+  },
+  "author": "Muhammad Medhat",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "@types/node": "^24.2.0"
+  }
+}
